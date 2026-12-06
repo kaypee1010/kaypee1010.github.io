@@ -76,6 +76,24 @@ UGC-CARE Listed | Impact Factor ≈ 2.1
 
 ---
 
+<div class="publication-card" data-type="conference">
+
+<b>AISISF: An AI-Driven Sustainable Infrastructure and Sovereignty Framework for Emerging Economies</b><br>
+2026 5th International Conference on Innovative Sustainable Computational Technologies (CISCT), Dehradun<br>
+IEEE Conference, 2026, pp. 439–444 | First Author | Scopus-indexed<br>
+<a href="https://doi.org/10.1109/CISCT69589.2026.11726921">doi:10.1109/CISCT69589.2026.11726921</a>
+
+</div>
+
+<div class="publication-card" data-type="conference">
+
+<b>DC-AIRA: A Decision-Centric AI Reference Architecture for Knowledge Management</b><br>
+2026 5th International Conference on Innovative Sustainable Computational Technologies (CISCT), Dehradun<br>
+IEEE Conference, 2026, pp. 463–467 | Co-Author | Scopus-indexed<br>
+<a href="https://doi.org/10.1109/CISCT69589.2026.11726894">doi:10.1109/CISCT69589.2026.11726894</a>
+
+</div>
+
 <div class="publication-card" data-type="chapter">
 
 <b>Role and Impact of Wearables in IoT Healthcare</b><br>

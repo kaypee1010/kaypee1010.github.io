@@ -20,7 +20,7 @@ h-index 7
 </span>
 
 <span style="background:#1f2937; padding:4px 10px; border-radius:6px; margin-right:6px; font-size:13px;">
-11 Publications
+13 Publications
 </span>
 
 <span style="background:#1f2937; padding:4px 10px; border-radius:6px; font-size:13px;">
@@ -93,7 +93,7 @@ Intelligent infrastructure, smart systems, AI-driven safety frameworks.
 </div>
 
 <div>
-<strong>11</strong><br>Publications
+<strong>13</strong><br>Publications
 </div>
 
 <div>
