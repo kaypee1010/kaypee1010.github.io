@@ -10,6 +10,35 @@ author_profile: true
 
 <div class="publication-card">
 
+<h4>🧭 Leading Change through Digital Transformation and AI</h4>
+
+<p><strong>Resource Person — Management Development Programme</strong></p>
+
+<p>
+<strong>Indian Society for Training & Development (ISTD), Dehradun Chapter</strong><br>
+Takshashila Sustainable Livelihood & Community Development Centre, THDC India Ltd., Rishikesh
+</p>
+
+<p>
+"Let's Reconfigure: Re-imagining Leadership for a Digital, Human-Centric and Future-Ready Organization" (two-day residential MDP, 27–28 November 2026)<br>
+<span class="talk-date">27 November 2026</span>
+</p>
+
+<p>
+Delivered an expert session for engineers, managers and officers from public and private sector organisations on how AI and digital tools can drive organisational change, and how leaders can begin the transformation in practical steps.
+</p>
+
+<div class="pub-buttons">
+<a class="btn btn--primary btn--small" href="/files/talks/istd-rishikesh-2026-certificate.jpeg">View Certificate</a>
+<a class="btn btn--primary btn--small" href="/files/talks/istd-rishikesh-2026.jpeg">View Photo</a>
+</div>
+
+</div>
+
+
+
+<div class="publication-card">
+
 <h4>🌊 AI Tools for Safety Management in Hydro Power Plants</h4>
 
 <p><strong>Invited Expert Lecture</strong></p>
