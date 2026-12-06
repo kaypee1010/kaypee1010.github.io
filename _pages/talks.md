@@ -29,8 +29,9 @@ Delivered an expert session for engineers, managers and officers from public and
 </p>
 
 <div class="pub-buttons">
-<a class="btn btn--primary btn--small" href="/files/talks/istd-rishikesh-2026-certificate.jpeg">View Certificate</a>
+<a class="btn btn--primary btn--small" href="/files/talks/istd-rishikesh-2026-resource-persons.jpg">Resource Persons</a>
 <a class="btn btn--primary btn--small" href="/files/talks/istd-rishikesh-2026.jpeg">View Photo</a>
+<a class="btn btn--primary btn--small" href="/files/talks/istd-rishikesh-2026-certificate.jpeg">View Certificate</a>
 </div>
 
 </div>
