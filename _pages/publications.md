@@ -32,6 +32,15 @@ author_profile: true
 
 <div class="publication-card" data-type="journal">
 
+<b>A Physics-Informed Neural Network Forward Solver for the Rough-Volatility Calibration Inverse Problem: Dimension Scaling on the Markovian-Lifted PDE and a Fast Warm-Start Hybrid</b><br>
+<i>Communications in Nonlinear Science and Numerical Simulation</i>, Elsevier, Vol. 167, Art. 111126, 2027 (online Dec 2026)<br>
+SCIE/Scopus Q1 Journal | Co-Author<br>
+<a href="https://doi.org/10.1016/j.cnsns.2026.111126">doi:10.1016/j.cnsns.2026.111126</a> · <a href="https://authors.elsevier.com/c/1oHKi3b655L2n0">Free access (until early Feb 2027)</a>
+
+</div>
+
+<div class="publication-card" data-type="journal">
+
 <b>Applied Machine Learning for Developing Next-Generation Functional Materials</b><br>
 <i>Advanced Functional Materials</i>, 2021<br>
 High-impact SCI Journal — Co-Author

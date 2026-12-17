@@ -98,6 +98,7 @@ Publications include SCI journals, Springer proceedings, IEEE conferences, and i
 
 Recent publications (2026):
 
+* A. Sharma, K. P. Singh, V. Sharma, "A physics-informed neural network forward solver for the rough-volatility calibration inverse problem: Dimension scaling on the Markovian-lifted PDE and a fast warm-start hybrid," Communications in Nonlinear Science and Numerical Simulation (Elsevier), vol. 167, art. 111126, 2027 (online Dec 2026). DOI: 10.1016/j.cnsns.2026.111126
 * K. P. Singh et al., "AISISF: An AI-Driven Sustainable Infrastructure and Sovereignty Framework for Emerging Economies," 5th IEEE CISCT, 2026. DOI: 10.1109/CISCT69589.2026.11726921
 * N. Rani, M. Arora, G. D. Makkar, K. P. Singh et al., "DC-AIRA: A Decision-Centric AI Reference Architecture for Knowledge Management," 5th IEEE CISCT, 2026. DOI: 10.1109/CISCT69589.2026.11726894
 * S. Preet et al., K. P. Singh, "Local Interpretability in Cardiac AI: Identifying Dominant Physiological Predictors Through LIME Methods," 5th IEEE CISCT, 2026, pp. 546–551. DOI: 10.1109/CISCT69589.2026.11726957
